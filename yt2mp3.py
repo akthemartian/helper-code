@@ -32,7 +32,7 @@ def get_output_folder() -> Path:
     raw_folder = os.environ.get("YT2MP3_OUTPUT_FOLDER", "").strip()
     if raw_folder:
         return Path(raw_folder).expanduser()
-    return Path("./mp3_out")
+    return Path("./yt2mp3_out")
 
 
 def get_url_index_filename() -> str:

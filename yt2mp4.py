@@ -6,7 +6,7 @@ import sys
 import time
 import yt_dlp
 
-DEFAULT_OUTPUT_FOLDER = "./mp4_out"
+DEFAULT_OUTPUT_FOLDER = "./yt2mp4_out"
 DEFAULT_URL_INDEX_FILENAME = ".yt2mp4_urls.json"
 
 QUALITY_OPTIONS: list[tuple[str, str, str | None]] = [
